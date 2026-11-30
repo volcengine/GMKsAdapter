@@ -14,7 +14,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "git@github.com:volcengine/Ads-CN.git", from: "7.9.10")
+        .package(url: "git@github.com:volcengine/Ads-CN.git", from: "7.8.15")
     ],
     targets: [
         .binaryTarget(
