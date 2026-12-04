@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "GMKsAdapter",
             url: "\(mainURL)/CSJMKsAdapter/5.7.20.1.0/CSJMKsAdapter.zip",
-            checksum: "60194fc97186ff2e20124a6debac35aa930fe43e4fe0bab7bbe3be6d04f6bdac"
+            checksum: "37130e6cc58ee90d4f0ae7b51b9e484d710481e21137809389c8ba76f7f678ac"
         ),
         .testTarget(
             name: "GMKsAdapterTests",
